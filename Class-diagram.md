@@ -1,1 +1,1 @@
-![](file:///C:/Users/Maemi/Desktop/class2.jpg)
+class
