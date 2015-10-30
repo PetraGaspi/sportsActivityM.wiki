@@ -1,1 +1,1 @@
-class
+![](https://github.com/PetraGaspi/sportsActivityM/commit/ce34b425dde15f4eb731f2b3379c829ec84bc9c7#diff-7fd3be7bab2cfa03939dbdc4f7b6f6ad)
